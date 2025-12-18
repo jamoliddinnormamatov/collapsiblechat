@@ -1,0 +1,38 @@
+package com.android.collapsiblechatthread.ui.components
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import com.android.collapsiblechatthread.ui.theme.TagBackground
+import com.android.collapsiblechatthread.ui.theme.TagBorder
+import com.android.collapsiblechatthread.ui.theme.TextSecondary
+
+
+@Composable
+fun TagChip(
+    text: String,
+    modifier: Modifier = Modifier
+) {
+    Text(
+        text = text,
+        modifier = modifier
+            .background(
+                color = TagBackground,
+                shape = RoundedCornerShape(4.dp)
+            )
+            .border(
+                width = 1.dp,
+                color = TagBorder,
+                shape = RoundedCornerShape(4.dp)
+            )
+            .padding(horizontal = 8.dp, vertical = 4.dp),
+        color = TextSecondary,
+        fontSize = 11.sp
+    )
+}
