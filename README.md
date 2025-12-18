@@ -36,7 +36,5 @@ git clone https://github.com/jamoliddinnormamatov/CollapsibleChatThread.git
 ## Author
 
 **Jamoliddin Normamatov**
+![qemu-system-x86_64_fuinLDUTHV](https://github.com/user-attachments/assets/14fc5623-a6c6-432b-8a12-e81d81cabb44)
 
-## License
-
-MIT License
